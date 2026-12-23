@@ -2,14 +2,14 @@
 
 [中文官网](https://guotao0628.github.io/tidyegret-studio/) · [English site](https://guotao0628.github.io/tidyegret-studio/en/) · [下载中心 / Downloads](https://guotao0628.github.io/tidyegret-studio/download/) · [发布说明 / Release notes](https://github.com/guotao0628/tidyegret-studio/releases/tag/v0.1.5)
 
-TidyEgret 是面向 **Windows 和 Linux** 的桌面磁盘清理工具。先查看占用和风险，再决定保留、隔离或清理。0.1.5 支持批量恢复、同名保护、保存保护规则和导出操作记录。
+TidyEgret 是面向 **Windows 和 Linux** 的桌面磁盘清理工具。先查看占用和风险，再决定保留、隔离或清理。0.1.6 开发版在 Windows 上增加已知缓存目录、空间快照、空目录和重复内容校验，并加入本地订单草稿、企业策略和 AI 默认关闭边界；Linux 已完成 XDG 与只读扫描基础库，桌面开发暂缓。
 
-TidyEgret is a disk cleanup tool for **Windows and Linux**. Review disk usage and risks before choosing what to keep, quarantine or remove. Version 0.1.5 adds local settings, protection rules and activity exports to the recovery workflow.
+TidyEgret is a disk cleanup tool for **Windows and Linux**. Review disk usage and risks before choosing what to keep, quarantine or remove. The 0.1.6 development work adds read-only known-cache analysis, snapshots, empty-directory reporting, duplicate-content verification, local order drafts, enterprise policy primitives and an AI-off-by-default boundary on Windows. Linux has XDG and read-only scan foundations; desktop work is paused.
 
 | 平台 / Platform | 当前状态 / Availability |
 | --- | --- |
 | Windows 11 x64 | 0.1.5 内测版 · Internal test build |
-| Linux | 后续发布，暂无安装包。发行版、架构、包格式和日期待定。Planned. Distributions, architectures, package formats and timing are undecided. |
+| Linux | 已有 XDG 与只读扫描基础库，Linux 桌面版和安装包暂缓。Foundation available; desktop work is paused. |
 
 ## Windows 11 x64
 
@@ -26,9 +26,9 @@ Choose one package. Run the portable EXE directly or use the per-user MSI instal
 
 ## Linux
 
-Linux 版尚未发布。上方 EXE 和 MSI 仅适用于 Windows。欢迎在[适配建议](https://guotao0628.github.io/tidyegret-studio/support/#linux)中说明发行版、版本号、处理器架构、桌面环境和使用场景。
+Linux 版尚未发布，桌面开发暂缓。上方 EXE 和 MSI 仅适用于 Windows。欢迎在[适配建议](https://guotao0628.github.io/tidyegret-studio/support/#linux)中说明发行版、版本号、处理器架构、桌面环境和使用场景。
 
-Linux will follow. The EXE and MSI are for Windows only. [Request Linux support](https://guotao0628.github.io/tidyegret-studio/en/support/#linux) with your distribution, version, CPU architecture, desktop environment and use case.
+Linux desktop work is paused. The EXE and MSI are for Windows only. [Request Linux support](https://guotao0628.github.io/tidyegret-studio/en/support/#linux) with your distribution, version, CPU architecture, desktop environment and use case.
 
 [平台支持](https://guotao0628.github.io/tidyegret-studio/docs/platforms/) · [Platform support](https://guotao0628.github.io/tidyegret-studio/en/docs/platforms/) · [开发路线图](https://guotao0628.github.io/tidyegret-studio/roadmap/) · [Roadmap](https://guotao0628.github.io/tidyegret-studio/en/roadmap/)
 
