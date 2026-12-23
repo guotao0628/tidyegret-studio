@@ -2,9 +2,9 @@
 
 [中文官网](https://guotao0628.github.io/tidyegret-studio/) · [English site](https://guotao0628.github.io/tidyegret-studio/en/) · [下载中心 / Downloads](https://guotao0628.github.io/tidyegret-studio/download/) · [发布说明 / Release notes](https://github.com/guotao0628/tidyegret-studio/releases/tag/v0.1.5)
 
-TidyEgret 是面向 **Windows 和 Linux** 的桌面磁盘清理工具。先查看占用和风险，再决定保留、隔离或清理。0.1.6 开发版在 Windows 上增加已知缓存目录、空间快照、空目录和重复内容校验，并加入本地订单草稿、企业策略和 AI 默认关闭边界；0.1.7 增加本机快照历史、可复用只读分析方案和重复文件保留建议；0.1.8/0.1.9 增加订单授权状态和商户二维码适配边界，未配置商户时不显示二维码。Linux 已完成 XDG 与只读扫描基础库，桌面开发暂缓。
+TidyEgret 是面向 **Windows 和 Linux** 的桌面磁盘清理工具。先查看占用和风险，再决定保留、隔离或清理。0.1.6 开发版在 Windows 上增加已知缓存目录、空间快照、空目录和重复内容校验，并加入本地订单草稿、企业策略和 AI 默认关闭边界；0.1.7 增加本机快照历史、可复用只读分析方案和重复文件保留建议；0.1.8/0.1.9 增加订单授权状态和商户二维码适配边界；0.1.10/0.1.11 增加续费、设备激活/换机和受保护的订单销售统计。未配置商户时不显示二维码。Linux 已完成 XDG 与只读扫描基础库，桌面开发暂缓。
 
-TidyEgret is a disk cleanup tool for **Windows and Linux**. Review disk usage and risks before choosing what to keep, quarantine or remove. The 0.1.6 development work adds read-only known-cache analysis, snapshots, empty-directory reporting, duplicate-content verification, local order drafts, enterprise policy primitives and an AI-off-by-default boundary on Windows. 0.1.7 adds local snapshot history, reusable read-only analysis recipes and duplicate-file keep suggestions. 0.1.8/0.1.9 add order/license status and a merchant-issued QR adapter boundary; no QR is shown without merchant configuration. Linux has XDG and read-only scan foundations; desktop work is paused.
+TidyEgret is a disk cleanup tool for **Windows and Linux**. Review disk usage and risks before choosing what to keep, quarantine or remove. The 0.1.6 development work adds read-only known-cache analysis, snapshots, empty-directory reporting, duplicate-content verification, local order drafts, enterprise policy primitives and an AI-off-by-default boundary on Windows. 0.1.7 adds local snapshot history, reusable read-only analysis recipes and duplicate-file keep suggestions. 0.1.8/0.1.9 add order/license status and a merchant-issued QR adapter boundary; 0.1.10/0.1.11 add renewal, device activation/replacement and protected order/sales reporting. No QR is shown without merchant configuration. Linux has XDG and read-only scan foundations; desktop work is paused.
 
 | 平台 / Platform | 当前状态 / Availability |
 | --- | --- |
@@ -34,8 +34,8 @@ Linux desktop work is paused. The EXE and MSI are for Windows only. [Request Lin
 
 ## 授权与联系 / Licensing and contact
 
-个人标准版永久免费。个人专业版计划每年 99 元，真实订阅需商户适配器配置后开放。个人定制和企业版按需报价。各版软件均闭源，软件知识产权归郭涛所有。此仓库发布官网静态文件和用户说明。
+个人标准版永久免费。个人专业版每年 99 元，真实订阅需商户适配器配置后开放。个人定制和企业版按需报价。各版软件均闭源，软件知识产权归郭涛所有。此仓库发布官网静态文件和用户说明。
 
-Personal Standard is free forever. Personal Pro is planned at CNY 99 per year. Real subscriptions require a configured merchant adapter. Individual custom work and enterprise deployments are quoted separately. All editions are closed source. Guo Tao (郭涛) owns the software IP. This repository hosts the website and user documentation.
+Personal Standard is free forever. Personal Pro costs CNY 99 per year. Real subscriptions require a configured merchant adapter. Individual custom work and enterprise deployments are quoted separately. All editions are closed source. Guo Tao (郭涛) owns the software IP. This repository hosts the website and user documentation.
 
 [guotao3s@163.com](mailto:guotao3s@163.com) · [授权与服务](https://guotao0628.github.io/tidyegret-studio/licensing/) · [Licensing](https://guotao0628.github.io/tidyegret-studio/en/licensing/)
