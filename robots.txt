@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://guotao0628.github.io/tidyegret-studio/sitemap-index.xml

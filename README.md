@@ -2,9 +2,9 @@
 
 [中文官网](https://guotao0628.github.io/tidyegret-studio/) · [English site](https://guotao0628.github.io/tidyegret-studio/en/) · [下载中心 / Downloads](https://guotao0628.github.io/tidyegret-studio/download/) · [发布说明 / Release notes](https://github.com/guotao0628/tidyegret-studio/releases/tag/v0.1.5)
 
-TidyEgret 是面向 **Windows 和 Linux** 的桌面磁盘清理工具。先查看占用和风险，再决定保留、隔离或清理。0.1.6 开发版在 Windows 上增加已知缓存目录、空间快照、空目录和重复内容校验，并加入本地订单草稿、企业策略和 AI 默认关闭边界；Linux 已完成 XDG 与只读扫描基础库，桌面开发暂缓。
+TidyEgret 是面向 **Windows 和 Linux** 的桌面磁盘清理工具。先查看占用和风险，再决定保留、隔离或清理。0.1.6 开发版在 Windows 上增加已知缓存目录、空间快照、空目录和重复内容校验，并加入本地订单草稿、企业策略和 AI 默认关闭边界；0.1.7 增加本机快照历史、可复用只读分析方案和重复文件保留建议。Linux 已完成 XDG 与只读扫描基础库，桌面开发暂缓。
 
-TidyEgret is a disk cleanup tool for **Windows and Linux**. Review disk usage and risks before choosing what to keep, quarantine or remove. The 0.1.6 development work adds read-only known-cache analysis, snapshots, empty-directory reporting, duplicate-content verification, local order drafts, enterprise policy primitives and an AI-off-by-default boundary on Windows. Linux has XDG and read-only scan foundations; desktop work is paused.
+TidyEgret is a disk cleanup tool for **Windows and Linux**. Review disk usage and risks before choosing what to keep, quarantine or remove. The 0.1.6 development work adds read-only known-cache analysis, snapshots, empty-directory reporting, duplicate-content verification, local order drafts, enterprise policy primitives and an AI-off-by-default boundary on Windows. 0.1.7 adds local snapshot history, reusable read-only analysis recipes and duplicate-file keep suggestions. Linux has XDG and read-only scan foundations; desktop work is paused.
 
 | 平台 / Platform | 当前状态 / Availability |
 | --- | --- |
